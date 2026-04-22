@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Altura.brinquedo"/>
+        <attribute name="authors" value="I1HN"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-22 08:50:16 "/>
+        <attribute name="created" value="STFITjtFQ0U0MzZTRU5BSTA4OzIwMjYtMDQtMjI7IjA4OjEzOjE1ICI7MjI5Nw=="/>
+        <attribute name="edited" value="STFITjtFQ0U0MzZTRU5BSTA4OzIwMjYtMDQtMjI7IjA4OjUwOjE2ICI7MTsyNDA3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="altura" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite sua altura em metros.&quot;" newline="True"/>
+            <input variable="altura"/>
+            <if expression="altura &lt;= 1.40">
+                <then>
+                    <output expression="&quot;Pode entrar no brinquedo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Altura insuficiente.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

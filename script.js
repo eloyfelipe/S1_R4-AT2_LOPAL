@@ -1,18 +1,12 @@
-let valor =Number (prompt("Escreva um valor de compra"));
-let compra =valor * 0.02
-let final =valor - desconto
-//let para criar a viriavel
+let altura = Number(prompt("Digite sua altura em metros."));
+//let para criar a variavel
 
-if(isNaN(valor)){
-    alert (`Voce nao digitou um numero`);
+if (isNaN(altura)) {
+    alert("Valor invalido, digite um valido")
 } else {
-     if (valor >= 150) {
-        alert (`O valor com desconto de 2% é ${compra}`);
-        
-     } else {
-        alert (`O valor da compra é ${final}`)(condition) {
-     }
-    
-     }   
+    if (altura <=1.40) {
+        alert("Pode entrar no brinquedo.")
+    } else {
+        alert("Altura insuficiente")
+    }
 }
-//if seria para a escolha. Um "se não"
