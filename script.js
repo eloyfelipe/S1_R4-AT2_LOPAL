@@ -1,7 +1,7 @@
 let numUm = Number(prompt("Insira seu número"));
 
 if (isNaN(numUm)){
-    alert("Digete corretamente o número")
+    alert("Digite corretamente o número")
 }else{
 // Usei o isNaN para verificar o valor que eu quero.
     if (numUm %2 == 0){
