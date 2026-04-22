@@ -1,12 +1,9 @@
-let altura = Number(prompt("Digite sua altura em metros."));
+let senha = prompt("Digite sua senha.")
+let confirma = prompt("Confirme sua senha.")
 //let para criar a variavel
 
-if (isNaN(altura)) {
-    alert("Valor invalido, digite um valido")
+if (senha===confirma){
+    alert("Acesso liberado.")
 } else {
-    if (altura <=1.40) {
-        alert("Pode entrar no brinquedo.")
-    } else {
-        alert("Altura insuficiente")
-    }
+    alert ("Acesso negado.")
 }
