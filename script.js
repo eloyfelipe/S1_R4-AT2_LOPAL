@@ -1,15 +1,18 @@
-let numUm = Number(prompt("Insira seu número"));
+let valor =Number (prompt("Escreva um valor de compra"));
+let compra =valor * 0.02
+let final =valor - desconto
+//let para criar a viriavel
 
-if (isNaN(numUm)){
-    alert("Digite corretamente o número")
-}else{
-// Usei o isNaN para verificar o valor que eu quero.
-    if (numUm %2 == 0){
-        alert(`${numUm} O numero é par`);
-    }else{ 
-        alert(`${numUm} O número é impar`);
-
-    }
+if(isNaN(valor)){
+    alert (`Voce nao digitou um numero`);
+} else {
+     if (valor >= 150) {
+        alert (`O valor com desconto de 2% é ${compra}`);
+        
+     } else {
+        alert (`O valor da compra é ${final}`)(condition) {
+     }
+    
+     }   
 }
-// O Number eu usei para guardar o número
-// O alert eu usei para ter a caixa de dialogo.
+//if seria para a escolha. Um "se não"
